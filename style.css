@@ -1,0 +1,39 @@
+
+
+.cart-text-wrapper {
+  width: fit-content; 
+  position: relative; 
+}
+
+
+.cart-text {
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: #1f2933;          
+  white-space: nowrap;
+  overflow: hidden;        
+  display: inline-block;
+  width: 0;                
+  animation: typing 3s steps(20) forwards; 
+}
+
+
+.cart-writer {
+  position: absolute;
+  bottom: -2.2rem;    
+  left: 0;
+  height: 2.2rem;
+  animation: cartMove 3s linear forwards; 
+}
+
+
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+
+@keyframes cartMove {
+  from { transform: translateX(0); }
+  to { transform: translateX(350px); }
+}
